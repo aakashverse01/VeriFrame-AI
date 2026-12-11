@@ -2,3 +2,4 @@ streamlit>=1.45.0
 opencv-python-headless>=4.8.0
 numpy>=1.24.0
 reportlab>=4.0.0
+deepfake-detect @ git+https://github.com/CodeRafay/deepfake-detect@55825b93e8c66d2c32daa71b272da1b71047611b
